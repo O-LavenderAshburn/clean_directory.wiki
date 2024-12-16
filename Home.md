@@ -2,6 +2,8 @@
 
 Cleandir is a lightweight and simple command-line tool designed to delete all files in a specified directory. It can also remove entire directories when used with certain flags, offering a variety of options to customize its behavior.
 
+Cleandir was created because programs like this didn't behave in the desired way and as a fun mini project.
+
 # Usage
 
 To run Cleandir, simply use the following syntax:
